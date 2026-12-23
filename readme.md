@@ -66,4 +66,17 @@ O espectro de massa invariante de 100 mil pares de múons do LHC mostra partícu
 
 </td>
 </tr>
+<tr>
+<td width="42%" valign="top">
+<a href="https://github.com/ixdarlan/simulador-reforma-tributaria"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ixdarlan/simulador-reforma-tributaria/main/docs/imagens/mercadoria-escuro.png"><img src="https://raw.githubusercontent.com/ixdarlan/simulador-reforma-tributaria/main/docs/imagens/mercadoria-claro.png" alt="Janela do Simulador da Reforma Tributária: a venda descrita à esquerda e, à direita, o preço em cada período de 2026 a 2033" width="100%"></picture></a>
+</td>
+<td valign="top">
+
+**[Simulador da Reforma Tributária](https://github.com/ixdarlan/simulador-reforma-tributaria)**<br>
+<sub>Programa para Windows · C# · .NET 10 · WPF</sub>
+
+Calcula os impostos de uma venda hoje e em cada etapa da reforma, até 2033, com a conta e a norma de cada número. O que ainda é projeção aparece separado do que já é lei. Na comparação com a calculadora oficial da Receita Federal, 1.648 valores de CBS, IBS e Imposto Seletivo saíram iguais, sem nenhuma diferença.
+
+</td>
+</tr>
 </table>
